@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festive Greeting Card</title>
+    <link rel="stylesheet" href="task(1).css">
+</head>
+<body>
+    <div class="card">
+        <h1>Happy Eid!</h1>
+        <p>
+            "نتمنى لكم عيدا سعيدًا مليئًا بالبركات. عيد مبارك لكم ولعائلتكم!"
+            
+        </p>
+        <button onclick="celebrate()">Celebrate</button>
+        <div class="balloons" id="balloons">
+            <div class="balloon" style="width:50px; height:50px; left:10%; background:#ff5733;"></div>
+            <div class="balloon" style="width:60px; height:60px; left:40%; background:#c70039;"></div>
+            <div class="balloon" style="width:70px; height:70px; left:70%; background:#ffbd33;"></div>
+        </div>
+    </div>
+    <script>
+        function celebrate() {
+            const balloons = document.getElementById('balloons');
+            balloons.style.display = 'block';
+            setTimeout(() => {
+                balloons.style.display = 'none';
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
